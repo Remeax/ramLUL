@@ -23,6 +23,7 @@ One launcher for the games. Install, play, and get updates that only download wh
 - **Minigame Party**: A variety of minigames with a unique set of characters. [Game page(not yet)](https://github.com/remeax)
 - **Cat and Mouse**: Cat and Mouse style game. Mice kill cats, cats kill mice. [Game page(not yet)](https://github.com/remeax)
 
+## Test Builds & Extra Launcher Info
 These are test builds. Everything stays in the folder you unpack the launcher in: games in `Games`, settings in `Data`. The launcher updates itself in place and keeps no old versions. A game goes elsewhere only if you choose so. To move or remove one, press the arrow beside **Play**.
 
 The launcher asks GitHub for new versions. It sends nothing about you or your PC.
